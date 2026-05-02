@@ -1,0 +1,21 @@
+{
+  "name": "Expense Tracker 2.0",
+  "short_name": "Expense Tracker",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#5e5ce6",
+  "description": "Track your expenses and budget",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='192' fill='%23ffffff'%3E%3Ccircle cx='96' cy='96' r='96' fill='%235e5ce6'/%3E%3Cpath d='M96 32v128m64-64H32' stroke='%23fff' stroke-width='16' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='512' height='512' fill='%23ffffff'%3E%3Ccircle cx='256' cy='256' r='256' fill='%235e5ce6'/%3E%3Cpath d='M256 128v256m128-128H128' stroke='%23fff' stroke-width='32' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
